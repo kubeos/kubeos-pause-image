@@ -1,0 +1,12 @@
+KubeOS pause image
+==================
+
+The pause image in this directory (pause.tar) is the upstream Kubernetes pause
+image, redistributed unmodified.
+
+  Copyright: The Kubernetes Authors
+  Licence:   Apache License 2.0 - see LICENSE next to this file
+  Source:    https://github.com/kubernetes/kubernetes/tree/master/build/pause
+
+KubeOS packages it so a node can start pods without pulling from a registry.
+The image itself is not modified.
