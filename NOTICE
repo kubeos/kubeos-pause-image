@@ -1,0 +1,12 @@
+KubeOS: kubeos-pause-image
+Copyright 2026 KubeOS contributors
+
+This repository's own work - the packaging in debian/ - is licensed AGPL-3.0
+(see LICENSE).
+
+The pause image in payload/usr/share/kubeos/pause/pause.tar is the upstream
+Kubernetes pause image, licensed Apache-2.0. Its licence and notice ship next
+to it at /usr/share/kubeos/pause/LICENSE and NOTICE.
+
+KubeOS is not affiliated with, endorsed by, or sponsored by the Kubernetes
+project or the Cloud Native Computing Foundation.
